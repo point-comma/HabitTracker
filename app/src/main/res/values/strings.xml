@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">HabitTracker</string>
+    <string name="progress_text">Сегодня %1$d выполненных привычек</string>
+</resources>

@@ -1,0 +1,43 @@
+*.iml
+.gradle
+/local.properties
+/.idea
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+*.apk
+*.aab
+*.dex
+*.class
+bin/
+gen/
+out/
+.navigation/
+*.log
+*.tmp
+
+# Android Studio
+.idea/caches
+.idea/libraries
+.idea/shelf
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/gradle.xml
+.idea/assetWizardSettings.xml
+.idea/dictionaries
+.idea/vcs.xml
+.idea/markdown-navigator.xml
+.idea/markdown-navigator/
+.idea/runConfigurations.xml
+
+# Gradle
+.gradle
+**/build/
+!src/**/build/
+
+# OS-specific
+.DS_Store
+Thumbs.db
